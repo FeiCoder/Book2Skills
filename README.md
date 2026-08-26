@@ -1,3 +1,5 @@
+
+
 # Book2Skills 🏭
 
 > **Agent 操作指南（Skills）生产工厂**
@@ -65,7 +67,7 @@ Book2Skills 是一个旨在将人类知识转化为 LLM Agent 易理解、可执
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/fz/Book2Skills.git
+git clone https://github.com/FeiCoder/Skill-Factory.git Book2Skills
 cd Book2Skills
 
 # 2. 安装 uv（如果尚未安装）
